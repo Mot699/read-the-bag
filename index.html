@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read the Bag | Free quilt class handoff worksheet</title>
+<meta name="description" content="A printable five-minute quilt class exercise. Pair four bags with a pattern card, spot the mismatches and check your answers.">
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:24px clamp(14px,4vw,52px);max-width:982px;background:#f7f3ea;color:#162f34;font:16px/1.45 system-ui,sans-serif}
+header,footer,.line{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+small,header{font:700 13px monospace;letter-spacing:.06em}
+header,footer{padding:16px 0;border-block:1px solid #83948d}
+h1,h2{font:normal clamp(45px,8vw,90px)/1 Georgia,serif;letter-spacing:-.045em;margin:20px 0 12px}
+h2{font-size:30px}p{max-width:68ch;margin:8px 0 18px}
+button{color:inherit;font:inherit;cursor:pointer;padding:10px 14px;background:#fff;border:1px solid #718383;border-radius:5px}
+button:focus-visible,a:focus-visible{outline:3px solid #ac4326;outline-offset:3px}
+.primary,button[aria-pressed=true]{color:white;background:#173f46}
+.deck{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+article{display:grid;grid-template-columns:56px 1fr;align-items:center;gap:12px;padding:12px;border:1px dashed #566767;background:#fff}
+article strong,article small{display:block}article small{color:#8e4428;margin-bottom:4px}
+article span{display:block;font-size:14px}.card{padding:16px;background:#e1eae3;border-left:4px solid #234749}
+.record{display:flex;align-items:center;gap:9px;padding:9px 0;border-top:1px solid #91a39a}
+.record b{margin-right:auto}.record button{padding:7px 12px}
+#answers{padding-bottom:14px}#answers p{margin:10px 0}
+footer{font-size:14px;display:block;margin-top:20px}a{color:inherit;font-weight:700}svg{width:100%}.print{display:none}
+@media(max-width:670px){.deck{grid-template-columns:1fr}.record{flex-wrap:wrap}.record b{width:100%}}
+@media print{
+ body{background:white;color:black;font-size:10pt;padding:0;max-width:none}header,footer,button,.screen,#score{display:none!important}
+ .print{display:block}.deck{grid-template-columns:1fr 1fr;gap:4mm}article{break-inside:avoid;padding:3mm}article span,article small{font-size:9pt}
+ h1{font-size:30pt;margin:0 0 3mm}h2{font-size:16pt;margin:3mm 0}.record{flex-wrap:nowrap}.record b{width:auto}.record span{flex:1}
+ body.key main{display:none}body.key #answers{display:block}body:not(.key) #answers{display:none}p{margin:2mm 0}.card{padding:2mm}
+}
+</style></head><body>
+<header><span>QUILT WORKSHOP &nbsp; / &nbsp; 05 MIN</span><button id="paper">Print student sheet</button></header>
+<main><h1>Read the Bag</h1>
+<p>Four bags came back after a break. Match each one to the pattern by letter and batch. Mark it ready only if the version, cut size, seam note and count all agree.</p>
+<section class="card"><small>PATTERN &nbsp; / &nbsp; BATCH 07 &nbsp; / &nbsp; REV C</small>
+<h2>Window block</h2>
+<div>All dimensions in inches. Seam allowance already included.</div>
+<div id="pattern"></div></section>
+<h2>Bag slips</h2>
+<div class="print">Cut around the dashed edges. Read each slip to your partner.</div>
+<div id="bags" class="deck"></div>
+<h2>What can move on?</h2>
+<div id="decisions"></div>
+<p id="score" role="status"></p>
+<div class="line"><button id="check" class="primary">Check my answers</button><button id="clear">Start over</button></div></main>
+<section id="answers" hidden><small>INSTRUCTOR COPY &nbsp; / &nbsp; BATCH 07</small><h2>Read the Bag · Key</h2><div id="keytext"></div>
+<p>Swap roles. What would you need to confirm before releasing a hold? Which mistake would a piece count alone miss?</p>
+<button id="teacher">Print instructor key</button></section>
+<footer><p>For your next class, <a href="https://proofwork-desk.pages.dev/quilt-pause/?ref=demo">make matching bag and pattern labels</a> free with our Quilt Pause tool. It checks quantities and missing seam notes. Compare revisions yourself. An optional US$9 teacher preset is available by inquiry.</p>
+Fictional example for handoff practice. Created with AI assistance. <a href="https://github.com/Mot699/read-the-bag">Source and feedback</a></footer>
+<noscript>Enable JavaScript to build the worksheet. It works offline with lesson.js in the same folder.</noscript>
+<script src="lesson.js"></script></body></html>
